@@ -1,2 +1,1 @@
-filebeat:9.5.1
-
+hyperf/hyperf:8.3-alpine-v3.24-swoole

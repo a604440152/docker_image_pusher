@@ -1,3 +1,2 @@
 velero/velero:v1.18.5
-
-
+jenkins/jenkins:2.580.3-lts

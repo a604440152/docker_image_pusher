@@ -1,3 +1,2 @@
 jenkins/inbound-agent:jdk21
-
-
+jenkins/inbound-agent:jdk20
